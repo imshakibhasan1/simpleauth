@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            gap: 20px;
+        }
+
+        .auth {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            Width: 300px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 5px;
+        }
+
+        input {
+            margin-bottom: 15px;
+            padding: 8px;
+            border-radius: 3px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        } 
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+        #registerBtn{
+            Margin-top: 10px;   
+        }
+
+
+        
+    </style>
+</head>
+<body>
+    <div class="auth">
+        <span id="show-el" style="padding: 10px;"></span>
+        <h1>Log In</h1>
+        <form action="" id="login">
+            <label for="lemail">Email:</label>
+            <input type="email" id="lemail" name="lemail" required>
+
+            <label for="lpassword">Password:</label>
+            <input type="password" id="lpassword" name="lpassword" required>
+
+            <button type="submit" id="loginBtn">Log In</button>   
+            <button type="button" id="registerBtn"><a href="/index.html">Register</a></button>   
+        </form>
+    </div>
+
+    <script src="log.js"></script>
+
+</body>
+</html>
